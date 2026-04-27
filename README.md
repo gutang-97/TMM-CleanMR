@@ -3,7 +3,7 @@
 This is the PyTorch implementation for our paper **CleanMR** (Submitted to TMM).
 
 ## Framework
-![CleanMR Architecture](./figure/framework.jpg)
+![CleanMR Architecture](./figure/CleanMR.jpg)
 
 ## Environment
 
